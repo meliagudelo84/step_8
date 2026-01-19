@@ -1,0 +1,335 @@
+.acknowledgement-d-step-8,
+.acknowledgement-d-step-8 * {
+  box-sizing: border-box;
+}
+.acknowledgement-d-step-8 {
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  align-items: center;
+  justify-content: flex-start;
+  position: relative;
+  overflow: hidden;
+}
+.topper {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+  width: 1170px;
+  height: 90px;
+  position: relative;
+}
+.frame-427321535 {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  align-items: center;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  position: relative;
+}
+.frame-6146 {
+  background: #ffffff;
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  height: 79px;
+  position: relative;
+}
+._1024-x-1024-vitality-logo {
+  border-style: solid;
+  border-color: transparent;
+  border-width: 1px;
+  flex-shrink: 0;
+  width: 101.18px;
+  height: 101.18px;
+  position: relative;
+  object-fit: cover;
+}
+.virtual-travel-club-survey {
+  color: #0361c1;
+  text-align: left;
+  font-family: "Montserrat-ExtraBold", sans-serif;
+  font-size: 17px;
+  line-height: 100%;
+  font-weight: 800;
+  text-transform: uppercase;
+  position: relative;
+  transform-origin: 0 0;
+  transform: rotate(0deg) scale(1, 1);
+}
+.frame-427321534 {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  align-items: center;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  position: relative;
+}
+.frame-427321532 {
+  background: #fcb814;
+  border-radius: 16px;
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  position: relative;
+  transform-origin: 0 0;
+  transform: rotate(0deg) scale(-1, 1);
+}
+.phone-enabled {
+  height: auto;
+  position: absolute;
+  left: 50%;
+  translate: -50% -50%;
+  top: 50%;
+  overflow: visible;
+}
+.call-to-claim-phone {
+  text-align: left;
+  font-family: "Montserrat-SemiBold", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  position: relative;
+}
+.call-to-claim-phone-span {
+  color: #163f58;
+}
+.call-to-claim-phone-span2 {
+  color: #0361c1;
+  text-decoration: underline;
+}
+.frame-427321668 {
+  background: linear-gradient(
+    0deg,
+    rgba(255, 255, 255, 0) 85.57692170143127%,
+    rgba(255, 255, 255, 1) 100%
+  );
+  padding: 48px 0px 48px 0px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.frame-427321666 {
+  display: flex;
+  flex-direction: row;
+  gap: 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: 1200px;
+  position: relative;
+}
+.frame-4273216662 {
+  background: linear-gradient(to left, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2));
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: center;
+  align-self: stretch;
+  flex: 1;
+  position: relative;
+}
+.frame-427321681 {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex: 1;
+  position: relative;
+}
+.header-2-1 {
+  flex-shrink: 0;
+  width: 576px;
+  height: 148px;
+  position: relative;
+  object-fit: cover;
+  aspect-ratio: 576/148;
+}
+.frame-427321667 {
+  background: var(--white, #ffffff);
+  border-style: solid;
+  border-color: #0361c1;
+  border-width: 3px;
+  padding: 0px 0px 48px 0px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+  justify-content: flex-start;
+  flex: 1;
+  min-height: 620px;
+  position: relative;
+  overflow: hidden;
+  backdrop-filter: blur(30px);
+}
+.frame-427321612 {
+  background: #0361c1;
+  padding: 24px 0px 24px 0px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.thank-you-firstname {
+  color: var(--neutral-white, #ffffff);
+  text-align: center;
+  font-family: "Montserrat-Bold", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  text-transform: uppercase;
+  position: relative;
+  align-self: stretch;
+}
+.frame-427321613 {
+  padding: 0px 32px 0px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.important-information-before-scheduling {
+  color: #0e364e;
+  text-align: center;
+  font-family: "Montserrat-Bold", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  text-transform: uppercase;
+  position: relative;
+  align-self: stretch;
+}
+.before-continuing-please-confirm {
+  color: #0e364e;
+  text-align: center;
+  font-family: "Montserrat-Bold", sans-serif;
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 700;
+  position: relative;
+  align-self: stretch;
+}
+.checkbox-content {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: 427px;
+  position: relative;
+}
+.checkbox-v-3 {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  position: relative;
+  overflow: visible;
+}
+.by-clicking-here-you-agree-to-the-terms-conditions-privacy-policy-and-consent-to-receive-promotional-emails-sms-texts-and-calls-including-pre-recorded-messages-and-or-calls-or-texts-made-from-an-auto-dial-telephone-dialing-system-from-sogno-tours-llc-d-b-a-vacation-vip-com-and-its-affiliates-parents-and-subsidiaries-text-data-and-other-charges-may-apply-at-the-address-numbers-provided-regardless-of-that-number-being-on-any-do-not-call-registry-your-consent-is-not-a-condition-of-any-purchase-as-an-alternative-to-the-consent-above-you-may-enter-the-promotion-here {
+  color: var(--text-default, #000000);
+  text-align: left;
+  font-family: "Montserrat-Regular", sans-serif;
+  font-size: 14px;
+  line-height: 140%;
+  font-weight: 400;
+  position: relative;
+  flex: 1;
+}
+.checkbox-v-32 {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  position: relative;
+  overflow: visible;
+}
+.checkbox-v-33 {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  position: relative;
+  overflow: visible;
+}
+.by-clicking-here-you-agree-to-the-terms-conditions-privacy-policy-and-consent-to-receive-promotional-emails-sms-texts-and-calls-including-pre-recorded-messages-and-or-calls-or-texts-made-from-an-auto-dial-telephone-dialing-system-from-sogno-tours-llc-d-b-a-vacation-vip-com-and-its-affiliates-parents-and-subsidiaries-text-data-and-other-charges-may-apply-at-the-address-numbers-provided-regardless-of-that-number-being-on-any-do-not-call-registry-your-consent-is-not-a-condition-of-any-purchase-as-an-alternative-to-the-consent-above-you-may-enter-the-promotion-here2 {
+  color: #000000;
+  text-align: left;
+  font-family: "Montserrat-Regular", sans-serif;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 400;
+  position: relative;
+  flex: 1;
+}
+.button-primary {
+  background: #fcb814;
+  padding: 16px 48px 16px 48px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  flex-shrink: 0;
+  height: 52px;
+  position: relative;
+}
+.start-now {
+  color: #ffffff;
+  text-align: center;
+  font-family: "Montserrat-Bold", sans-serif;
+  font-size: 20px;
+  line-height: 100%;
+  font-weight: 700;
+  text-transform: uppercase;
+  position: relative;
+}
+.footer {
+  background: #071d4e;
+  padding: 48px 0px 48px 0px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.rectangle {
+  flex-shrink: 0;
+  width: 209px;
+  height: 112px;
+  position: relative;
+  object-fit: cover;
+}
+._5900-lake-ellenor-dr-suite-300-orlando-fl-32809-vacation-vip-copyright-2023-all-rights-reserved-california-sot-2133740-50-florida-sot-st-40965 {
+  color: var(--basic-white, #ffffff);
+  text-align: center;
+  font-family: "Roboto-Regular", sans-serif;
+  font-size: 13px;
+  line-height: 22px;
+  font-weight: 400;
+  position: relative;
+  width: 531px;
+}
